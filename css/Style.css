@@ -1,0 +1,7 @@
+.result{
+    background-color: #ef2d2d;
+    color: #fff;
+    padding: 12px;
+    transition: all 1s linear;
+    text-align: center;
+}
